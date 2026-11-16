@@ -13,5 +13,4 @@ I am interested in everything cyber-security related, machine learning, and reve
 
 <!-- BLOG-POST-LIST:START -->
 - [Beyond ARTEX: what 14 AI pentest tools give away](https://andpalmier.com/posts/agentic-frameworks-beyond-artex/)
-- [ARTEX: reading the source behind the IOCs](https://andpalmier.com/posts/artex-source-behind-iocs/)
 <!-- BLOG-POST-LIST:END -->

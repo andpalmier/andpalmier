@@ -12,9 +12,9 @@ I am interested in everything cyber-security related, machine learning, and reve
 ### 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Numa: reading the manual behind the IOCs](https://andpalmier.com/posts/numa-manual-behind-iocs/)
 - [Beyond ARTEX: what 14 AI pentest tools give away](https://andpalmier.com/posts/agentic-frameworks-beyond-artex/)
 - [ARTEX: reading the source behind the IOCs](https://andpalmier.com/posts/artex-source-behind-iocs/)
 - [Releasing an Abuse.ch toolkit for threat intelligence](https://andpalmier.com/posts/abuse-ch-toolkit/)
 - [KawaiiGPT - Deep dive into the &quot;malicious LLM&quot;](https://andpalmier.com/posts/kawaiigpt-analysis/)
-- [Interview preparation for a Cyber Threat Intelligence role](https://andpalmier.com/posts/cti-interview-preparation/)
 <!-- BLOG-POST-LIST:END -->
